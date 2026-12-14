@@ -1,6 +1,6 @@
 # Yuvan Rachakonda
 
-Electrical engineering student at the University of Florida (class of 2030, math minor). I build small devices around sensors and microcontrollers. I'm working toward power and energy roles first, and chip design (VLSI/RTL) longer term.
+Electrical engineering student at the University of Florida (class of 2030, math minor). I build small devices around sensors and microcontrollers.
 
 ## Projects
 
