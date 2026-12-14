@@ -1,6 +1,6 @@
 # Hi, I'm Yuvan
 
-I'm an electrical engineering student at the University of Florida (class of 2030), minoring in math. I'm looking for internships in power and energy, and my longer-term goal is chip design (VLSI/RTL). I'm also interested in quantitative finance.
+I'm an electrical engineering student at the University of Florida (class of 2030), minoring in math.
 
 ## Projects
 
