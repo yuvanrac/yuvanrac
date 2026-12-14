@@ -1,14 +1,16 @@
-# Hi, I'm Yuvan
+# Yuvan Rachakonda
 
-I'm an electrical engineering student at the University of Florida (class of 2030), minoring in math.
+Electrical engineering student at the University of Florida (class of 2030, math minor). I build small devices around sensors and microcontrollers. I'm working toward power and energy roles first, and chip design (VLSI/RTL) longer term.
 
 ## Projects
 
-[Thermal Vision Stove Safety Monitor](https://github.com/yuvanrac/esp32-stove-safety-monitor): a battery-powered ESP32 device that uses a thermal sensor and a motion sensor to warn you when a stove is left hot with nobody around. In testing against a thermocouple, its readings had a mean error of 6.9 °C.
+[**Thermal Vision Stove Safety Monitor**](https://github.com/yuvanrac/esp32-stove-safety-monitor): an ESP32 with an MLX90640 thermal sensor and a motion sensor. It sounds a buzzer and sends a phone alert when a burner is hot and nobody is nearby. It runs on an 18650 battery in a 3D-printed enclosure, and its readings were within 6.9 °C of a thermocouple on average.
 
-## Tools I've used
+**Obstacle-alert clip** (team project, fall 2026, UF EGN 2020C): a clip-on device for blind and low-vision users. An Arduino reads an ultrasonic distance sensor and vibrates or buzzes when something gets close.
 
-C++ on Arduino and ESP32, Autodesk Inventor and Fusion 360, NI Multisim, soldering and breadboard prototyping.
+## Tools
+
+C++ on Arduino and ESP32, I2C sensors, soldering and protoboard builds, Autodesk Inventor and Fusion 360, NI Multisim.
 
 ## Contact
 
